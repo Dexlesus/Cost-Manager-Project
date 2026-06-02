@@ -66,10 +66,10 @@ router.get("/api/users/:id", async (req, res) => {
     }
 
     let total = 0;
-
+    
     try {
       const totalResponse = await axios.get(
-        `http://localhost:3002/api/total/${user.id}`,
+        `https://costs-service-ujsi.onrender.com/api/total/${user.id}`,
       );
 
       total = totalResponse.data.total;

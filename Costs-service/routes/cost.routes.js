@@ -48,7 +48,7 @@ router.post("/api/add", async (req, res) => {
     let userExists = false;
 
     try {
-      await axios.get(`http://localhost:3001/api/users/${userid}`);
+      await axios.get(`https://users-service-k1oq.onrender.com/api/users/${userid}`);
 
       userExists = true;
     } catch (err) {

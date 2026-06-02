@@ -17,7 +17,7 @@ async function requestLogger(
   try {
 
     await axios.post(
-      "https://cost-manager-project-1qsy.onrender.com/api/logs",
+      "https://logs-service-nz20.onrender.com/api/logs",
       {
         level: "info",
         message: "Request received",
